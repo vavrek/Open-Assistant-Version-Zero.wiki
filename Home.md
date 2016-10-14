@@ -1,4 +1,4 @@
-**Welcome to the OpenAssistant wiki!**
+**Welcome to the OpenAssistant Wiki!**
 
 We want talking robots.
 
