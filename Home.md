@@ -1,4 +1,4 @@
-Welcome to the OpenAssistant wiki!
+**Welcome to the OpenAssistant wiki!**
 
 We aim to create a global open source standard for artificial intelligence development.
 
@@ -8,7 +8,7 @@ We want responsive machines that will automate all of our tedious tasks.
 
 Let's build a structure to enable everyone to enjoy a higher standard of computer interaction.
 
-Everyone will want this.
+Everyone will want this...
 
 Entire industries will rise based on such technology.
 
