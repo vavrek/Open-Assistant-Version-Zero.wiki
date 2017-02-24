@@ -8,8 +8,6 @@ We aim to create a global open source standard for artificial intelligence devel
 
 Let's build a structure to enable everyone to enjoy a higher standard of computer interaction.
 
-Everyone will want this...
-
 Entire industries will rise based on such technology.
 
 Humans will be liberated from their mice and keyboards.
